@@ -1,0 +1,17 @@
+{
+  "name": "aiso-operations-bot",
+  "version": "2.1.2",
+  "description": "AISO Operations Bot for controlled refresh, comparison page generation, attribution injection, validation, backup, overwrite, and deploy workflows.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "plan": "node src/index.js plan",
+    "validate": "node src/index.js validate",
+    "build": "node src/index.js build",
+    "run": "node src/index.js run",
+    "generate-comparisons": "node src/index.js generate-comparisons",
+    "inject-attribution": "node src/index.js inject-attribution",
+    "help": "node src/index.js help"
+  },
+  "license": "UNLICENSED"
+}
